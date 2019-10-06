@@ -1,1 +1,3 @@
 Welcome to the uMatic2 wiki!
+
+Please see the list of topics on the left ->
