@@ -1,9 +1,11 @@
+PLEASE READ AND UNDERSTAND ALL OF THESE DIRECTIONS BEFORE YOU UNDERTAKE A DIRECT FIRMWARE UPDATE OF THE MEGA 2560
+
 If you don't want to mess around with the Arduino IDE, installing/modifying libraries, etc., then goto
 [https://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/](https://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/) and follow the download & installation instructions for your operating system.
 
 Copy [uMatic2_MEGA_2560_PRO.ino.mega.hex](https://github.com/IndyRick/uMatic2/blob/master/uMatic2_MEGA_2560_PRO.ino.mega.hex) to the AVRDUDESS install folder
 - On the uMatic2_MEGA_2560_PRO.ino.mega.hex page, right-click the Raw button, and click Save link as...
-- PLEASE NOTE: 
+- PLEASE NOTE: Failure to Save from the Raw button will give you a file that will corrupt your mega 2560.  You CAN recover from this error, but it's best to avoid it in the first place.
 
 Connect your Arduino MEGA board to your computer.
 
