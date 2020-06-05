@@ -2,7 +2,8 @@ If you don't want to mess around with the Arduino IDE, installing/modifying libr
 [https://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/](https://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/) and follow the download & installation instructions for your operating system.
 
 Copy [uMatic2_MEGA_2560_PRO.ino.mega.hex](https://github.com/IndyRick/uMatic2/blob/master/uMatic2_MEGA_2560_PRO.ino.mega.hex) to the AVRDUDESS install folder
-- On the uMatic2_MEGA_2560_PRO.ino.mega.hex page, right-click the Raw button, and click Save As...
+- On the uMatic2_MEGA_2560_PRO.ino.mega.hex page, right-click the Raw button, and click Save link as...
+- PLEASE NOTE: 
 
 Connect your Arduino MEGA board to your computer.
 
