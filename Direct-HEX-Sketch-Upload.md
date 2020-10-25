@@ -24,3 +24,6 @@ Click the Detect button
 Click the Program! button
 
 Follow the instructions on the Nextion display to set your Call Sign
+
+This is what a successful programming run looks like:
+![Success screenshot](https://github.com/IndyRick/uMatic2/blob/master/AVRDusess_Success.png)
