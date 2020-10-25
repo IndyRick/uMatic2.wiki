@@ -7,7 +7,7 @@ Copy [uMatic2_MEGA_2560_PRO.ino.mega.hex](https://github.com/IndyRick/uMatic2/bl
 - On the uMatic2_MEGA_2560_PRO.ino.mega.hex page, right-click the Raw button, and click Save link as...
 - PLEASE NOTE: Failure to Save from the Raw button will give you a file that will corrupt your mega 2560.  You CAN recover from this error, but it's best to avoid it in the first place.
 
-Connect your Arduino MEGA board to your computer.
+Connect your Arduino MEGA board to your computer using the micro USB port on the 2560 board itself - not the connector soldered directly to the printed circuit board..
 
 Start AVRDudess and set it just like below (see NOTE following):
 
