@@ -15,6 +15,12 @@ Start AVRDudess and set it just like below (see NOTE following):
 
 NOTE: Please set the Port (from the drop-down list) and the Flash location (from the file picker) to match your computer
 
+Click the Detect button
+- If you see something like "Detected 1e9801 = ATmega2560", then your keyer is ready to program
+- If you see something like "WARNING: Unable to detect MCU", that means you have a settings or communication problem
+  - Double-check all settings and unplug/plug the cable until the board is detected.
+  - NOTE: Programming won't be successful if the board is not detected.
+
 Click the Program! button
 
 Follow the instructions on the Nextion display to set your Call Sign
